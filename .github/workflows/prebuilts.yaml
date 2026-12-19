@@ -8,7 +8,7 @@ jobs:
   build:
     strategy: 
       matrix:
-        board: octopus]
+        board: [octopus]
 
     runs-on: ubuntu-latest
     steps:
